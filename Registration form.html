@@ -1,0 +1,69 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>User Registration with LocalStorage</title> 
+<link rel="stylesheet" href="style.css">  
+</head> 
+<body> 
+    <header class="header"> 
+  <h1>My webpage</h1> 
+  <button id="showRegBtn" class="showRegBtn">Register Here</button>     </header> 
+ 
+<div class="users" id="userList"> 
+  <h3>Registered Users</h3> 
+  <ul id="users"></ul> 
+</div> 
+ 
+<div class="container" id="registrationContainer" style="display:none;"> 
+  <h2>Registration Form</h2> 
+  <form id="registrationForm"> 
+    <label>Full Name:</label> 
+    <input type="text" id="name"> 
+    <span id="nameError" class="error"></span> 
+ 
+    <label>Email:</label> 
+    <input type="text" id="email"> 
+    <span id="emailError" class="error"></span> 
+ 
+    <label>Password:</label> 
+    <input type="password" id="password"> 
+    <span id="passwordError" class="error"></span> 
+ 
+   <label>Confirm Password:</label> 
+   <input type="password" id="confirmPassword"> 
+   <span id="confirmError" class="error"></span>
+      <label>Age:</label> 
+   <input type="number" id="age"> 
+   <span id="ageError" class="error"></span> 
+    <label>Phone Number:</label> 
+    <input type="text" id="phone"> 
+    <span id="phoneError" class="error"></span> 
+ 
+    <label>Gender:</label> 
+    <select id="gender"> 
+      <option value="">-- Select Gender --</option> 
+      <option value="Male">Male</option> 
+      <option value="Female">Female</option> 
+      <option value="Other">Other</option> 
+    </select> 
+    <span id="genderError" class="error"></span> 
+ 
+    <label> 
+      <input type="checkbox" id="terms"> I agree to the Terms & Conditions     </label> 
+    <span id="termsError" class="error"></span> 
+ 
+    <button type="submit">Register</button> 
+  </form> 
+</div> 
+<footer class="footer"> 
+    <p class="para"> my web page &copy;2025</p> 
+</footer> 
+ 
+<script src="script.js"></script> 
+<script>   document.getElementById('showRegBtn').onclick = function() {     var reg = document.getElementById('registrationContainer');     reg.style.display = reg.style.display === 'none' ? 'block' : 'none'; 
+  }; 
+</script> 
+</body> 
+</html>
